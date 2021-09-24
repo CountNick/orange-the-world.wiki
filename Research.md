@@ -9,5 +9,13 @@ Orange the world is an initiative started by UN Women Nederland. It's a fundrais
 
 UN Women wants a game like app which tells the story of Hindeloo a man that live is Sierra Leone. Hindeloo visits villages to go talk to women and girls about violence, especially sexual violence. The main concept behind the application is that Orange the World donors can visit the application online and follow the route Hindeloo has to walk everyday. The main takeaway here should be the conversations with women and girls he has along his journey and the time it takes him to complete all these conversations.
 
+## Gamelike controls possibilities 
+
+### Mapbox camera control
+
+One of the options would be to have users controlling the camera with an absolute positioned element in front of the map. The element would resemble the player character(current position of the user on the map).
+
+[Camera control demo](https://codepen.io/nick-meijer/pen/NWgMqNz)
+
 ## Requirements 
 
