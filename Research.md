@@ -1,0 +1,13 @@
+## Introduction
+After finishing my thesis project which focused on the relation between the social position of women in developing countries and water scarcity, Sahar of UN Women asked if I would be interested in doing another interactive project for Orange the World. 
+
+## What is Orange the world?
+Orange the world is an initiative started by UN Women Nederland. It's a fundraiser project which focuses on violence against women and girls.
+
+
+## What does Orange the world want?
+
+UN Women wants a game like app which tells the story of Hindeloo a man that live is Sierra Leone. Donors of the initiative orange the world can visit the application online and follow the route Hindeloo has to walk everyday. The main 
+
+## Requirements 
+
