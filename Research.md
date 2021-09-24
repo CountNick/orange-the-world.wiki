@@ -27,5 +27,9 @@ One of the options would be to have users controlling the camera with an absolut
 
 [Camera control demo](https://codepen.io/nick-meijer/pen/NWgMqNz)
 
+## Linear story(based on thesis project)
+
+The advantage of using a linear story is that there's a lot of control in which direction you can send the users attention
+
 ## Requirements 
 
