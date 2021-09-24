@@ -18,8 +18,12 @@ UN Women wants a game like app which tells the story of Hindeloo a man that live
 One of the options would be to have users controlling the camera with an absolute positioned element in front of the map. The element would resemble the player character(current position of the user on the map).
 
 #### Pro's
+- Gives the feeling you are flying over the map
 
 #### Cons
+
+- No collision detection
+- Not really walking across the map, you're controlling the camera
 
 [Camera control demo](https://codepen.io/nick-meijer/pen/NWgMqNz)
 
