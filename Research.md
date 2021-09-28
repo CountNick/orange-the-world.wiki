@@ -15,7 +15,7 @@ UN Women wants a game like app which tells the story of Hindolo a man that live 
 
 ### Mapbox camera control
 
-One of the options would be to have users controlling the camera with an absolute positioned element in front of the map. The element would resemble the player character(current position of the user on the map).
+One of the options would be to have users controlling the camera with an absolute positioned element in front of the map. The element would resemble the player character(current position of the user on the map). One of the main issues with this method is that users wouldn't be walking over the map as they essentially are controlling the camera. This means they are basically flying over the map which might not be the approach we're looking for.
 
 #### Pro's
 - Gives the feeling you are flying over the map
@@ -24,6 +24,7 @@ One of the options would be to have users controlling the camera with an absolut
 
 - No collision detection
 - Not really walking across the map, you're controlling the camera
+- Gives the feeling you are flying over the map
 
 [Camera control demo](https://codepen.io/nick-meijer/pen/NWgMqNz)
 
