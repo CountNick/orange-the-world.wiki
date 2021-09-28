@@ -29,7 +29,17 @@ One of the options would be to have users controlling the camera with an absolut
 
 ## Linear story(based on thesis project)
 
-The advantage of using a linear story is that there's a lot of control in which direction you can send the users attention
+The advantage of using a linear story is that there's a lot of control in which direction you can send the users attention. 
+
+#### Pro's
+- Gives the feeling you are flying over the map
+
+#### Cons
+
+- Static
+
+## Unity based game
+
 
 ## Requirements 
 
