@@ -28,7 +28,7 @@ One of the options would be to have users controlling the camera with an absolut
 
 [Camera control demo](https://codepen.io/nick-meijer/pen/NWgMqNz)
 
-## Linear story(based on thesis project)
+## Linear story
 
 The advantage of using a linear story is that there's a lot of control in which direction you can send the users attention. 
 
@@ -40,6 +40,16 @@ The advantage of using a linear story is that there's a lot of control in which 
 - Static
 
 ## Unity based game
+
+A Unity based 3d game would ba a nice solution. Mapbox offers a SDK where you can use their assets freely and there's a lot of room for innovative interactions here. It's for example possible to make a location based game, AR-game or something different.
+
+#### Pro's
+- WEBGL support which means it can run in the browser
+
+#### Cons
+- WEBGL support doesn't always work on mobile browsers
+
+- Static
 
 
 ## Requirements 
