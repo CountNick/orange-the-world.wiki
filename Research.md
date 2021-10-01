@@ -6,10 +6,15 @@ After finishing my thesis project which focused on the relation between the soci
 ## What is Orange the world?
 Orange the world is an initiative started by UN Women Nederland. It's a fundraiser project which focuses on violence against women and girls.
 
-
 ## What does Orange the world want?
 
-UN Women wants a game like app which tells the story of Hindolo a man that live is Sierra Leone. Hindolo visits villages to go talk to women and girls about violence, especially sexual violence. The main concept behind the application is that Orange the World donors can visit the application online and follow the route Hindolo has to walk everyday. The main takeaway here should be the conversations with women and girls he has along his journey and the time it takes him to complete all these conversations.
+UN Women wants a game like app which tells the story of Hindolo a man that live is Sierra Leone. Hindolo visits villages to go talk to women and girls about violence, especially sexual violence. The main concept behind the application is that Orange the World donors can visit the application online and follow the route Hindolo has to walk everyday. The main takeaway here should be the conversations with women and girls he has along his journey and the time it takes him to complete all these conversations. The main goal of the application is that it has to give users insight in the problem of violence against women and girls in Sierra Leone in an interactive way.
+
+## Design challenge 
+
+Hoe zijn de effecten van waterschaarste op de positie van vrouwen in ontwikkelingslanden door middel van interactieve datavisualisatie inzichtelijk te maken voor personen uit Westerse culturen?
+
+How is the influence of violence towards women and girls in Sierra Leone 
 
 
 ### Mapbox camera control
@@ -55,5 +60,7 @@ A Unity based 3d game would ba a nice solution. Mapbox offers a SDK where you ca
 - Static
 
 
-## Requirements 
+
+
+
 
