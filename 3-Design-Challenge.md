@@ -1,5 +1,6 @@
 ## Design challenge 
 
-Hoe zijn de effecten van waterschaarste op de positie van vrouwen in ontwikkelingslanden door middel van interactieve datavisualisatie inzichtelijk te maken voor personen uit Westerse culturen?
 
-How is the influence of (sexual) violence towards women and girls in Sierra Leone 
+- How are the effects of (sexual) violence towards women and girls in Sierra Leone made visible through an interactive experience on a map for donors of orange the world in the Netherlands? - (The story of women and girls in Sierra Leone)
+
+- How is what Hindolo does on his walk for a child journey made insightful for donors of orange the world in the Netherlands?  - (Hindolo's story)
