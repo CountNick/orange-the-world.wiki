@@ -1,3 +1,7 @@
+## Introduction
+
+In order to make a good design challenge it is important what the story is going to focus on. In our first meeting Marije stated that it would be important to put focus on the journey Hindolo is walking instead of creating awareness 
+
 ## Design challenge 
 
 
