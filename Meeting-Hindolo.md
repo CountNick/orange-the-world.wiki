@@ -15,7 +15,7 @@ The 800km walk starts on November first and ends on the tenth of December, he wi
 When he reaches a village there are a couple of things Hindolo does:
 
 - Washing the feet of 18 women 
-- Planting a tree to simbolize a new beginning
+- Planting a tree to symbolise a new beginning
 - Do a pledge with the men of the village to hold each other accountable against rape culture
 - Asking for forgiveness
 
