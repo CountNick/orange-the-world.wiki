@@ -23,7 +23,7 @@ Hindolo uses the number 18 because this resembles the age of maturity.
 
 ## Story that needs to be told
 
-Hindolo highlighted that this story needs to be told, he stated Sierr Leone has:
+Hindolo highlighted that this story needs to be told, he stated Sierra Leone has:
 - One of the highest death rates in the world
 - Literacy rate amongst women is very low
 
